@@ -316,7 +316,6 @@ vinyl-airplay/
 │   ├── reference.md
 │   ├── airplay2.md          # AirPlay 2 / cliairplay setup
 │   └── images/              # UI screenshots
-├── site/                    # Product landing page (GitHub Pages)
 ├── screenshots/             # Hardware photos
 ├── settings.json            # User configuration (auto created)
 └── data/                    # SQLite database, artwork, FLAC recordings
