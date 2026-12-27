@@ -202,9 +202,9 @@
     <span class="np-time" id="np-time-dur" title="Remaining">-0:00</span>
   </div>
   <div class="eq-row">
-    <div class="eq-group eq-tone"><span class="eq-label">Bass</span><input type="range" class="eq-slider" id="eq-bass" min="-12" max="12" value="0" step="1" oninput="sendEQ()"></div>
-    <div class="eq-group eq-tone"><span class="eq-label">Treble</span><input type="range" class="eq-slider" id="eq-treble" min="-12" max="12" value="0" step="1" oninput="sendEQ()"></div>
-    <div class="eq-group eq-vol"><span class="eq-label">Vol</span><input type="range" class="eq-slider" id="eq-volume" min="0" max="100" value="80" step="1" oninput="sendVolume()"></div>
+    <div class="eq-group eq-tone"><span class="eq-label">Bass</span><input type="range" class="eq-slider" id="eq-bass" aria-label="Bass" min="-12" max="12" value="0" step="1" oninput="sendEQ()"></div>
+    <div class="eq-group eq-tone"><span class="eq-label">Treble</span><input type="range" class="eq-slider" id="eq-treble" aria-label="Treble" min="-12" max="12" value="0" step="1" oninput="sendEQ()"></div>
+    <div class="eq-group eq-vol"><span class="eq-label">Vol</span><input type="range" class="eq-slider" id="eq-volume" aria-label="Volume" min="0" max="100" value="80" step="1" oninput="sendVolume()"></div>
     <button class="eq-expand-btn" onclick="showEQPanel()" title="Advanced EQ"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><circle cx="4" cy="12" r="2"/><circle cx="12" cy="10" r="2"/><circle cx="20" cy="14" r="2"/></svg></button>
   </div>
 </div>
@@ -230,15 +230,15 @@
       <button class="eq-preset-btn" data-preset="bright" onclick="applyPreset('bright')">Bright</button>
     </div>
     <div class="eq-bands-container">
-      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-0" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-0">0</span><span class="eq-band-label">60</span></div>
-      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-1" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-1">0</span><span class="eq-band-label">250</span></div>
-      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-2" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-2">0</span><span class="eq-band-label">1k</span></div>
-      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-3" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-3">0</span><span class="eq-band-label">3.5k</span></div>
-      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-4" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-4">0</span><span class="eq-band-label">10k</span></div>
+      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-0" aria-label="60 Hz" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-0">0</span><span class="eq-band-label">60</span></div>
+      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-1" aria-label="250 Hz" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-1">0</span><span class="eq-band-label">250</span></div>
+      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-2" aria-label="1 kHz" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-2">0</span><span class="eq-band-label">1k</span></div>
+      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-3" aria-label="3.5 kHz" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-3">0</span><span class="eq-band-label">3.5k</span></div>
+      <div class="eq-band"><input type="range" class="eq-band-slider" id="eq-band-4" aria-label="10 kHz" min="-12" max="12" value="0" step="1" orient="vertical" oninput="sendBands()"><span class="eq-band-val" id="eq-band-val-4">0</span><span class="eq-band-label">10k</span></div>
     </div>
     <div style="display:flex;gap:0.5rem;margin-top:0.6rem">
-      <div class="eq-group" style="flex:1"><span class="eq-label" style="color:var(--amber);font-size:0.68rem;font-weight:600;min-width:38px">Bass</span><input type="range" class="eq-slider" id="eq-bass-adv" min="-12" max="12" value="0" step="1" oninput="sendEQFromAdv()"></div>
-      <div class="eq-group" style="flex:1"><span class="eq-label" style="color:var(--amber);font-size:0.68rem;font-weight:600;min-width:38px">Treble</span><input type="range" class="eq-slider" id="eq-treble-adv" min="-12" max="12" value="0" step="1" oninput="sendEQFromAdv()"></div>
+      <div class="eq-group" style="flex:1"><span class="eq-label" style="color:var(--amber);font-size:0.68rem;font-weight:600;min-width:38px">Bass</span><input type="range" class="eq-slider" id="eq-bass-adv" aria-label="Bass" min="-12" max="12" value="0" step="1" oninput="sendEQFromAdv()"></div>
+      <div class="eq-group" style="flex:1"><span class="eq-label" style="color:var(--amber);font-size:0.68rem;font-weight:600;min-width:38px">Treble</span><input type="range" class="eq-slider" id="eq-treble-adv" aria-label="Treble" min="-12" max="12" value="0" step="1" oninput="sendEQFromAdv()"></div>
     </div>
   </div>
 </div>
